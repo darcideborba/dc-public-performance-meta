@@ -9,10 +9,10 @@ the files below.
 
 | Path | Description |
 |---|---|
-| `data/effect_sizes_long.csv` | 20 effect sizes from 14 studies, one row per coefficient (study, year, country, n, coefficient type, construct, capability type, outcome, outcome domain, measurement, sector, language, publication type) |
-| `data/supplementary_data.xlsx` | Search strategy and strings, PRISMA counts, all screened records, full-text assessment, included and excluded studies, stratified, sensitivity, subgroup and meta-regression results, audit and corrections log, legend |
-| `code/analysis.R` | Reproduces stratified estimates, meta-regressions, subgroups, sensitivity analyses, small-study tests and the forest plot |
-| `figures/` | Figure 1 (PRISMA 2020 flow), Figure 2 (forest plot by coefficient type), Figure 3 (multilevel framework) |
+| `effect_sizes_long.csv` | 20 effect sizes from 14 studies, one row per coefficient (study, year, country, n, coefficient type, construct, capability type, outcome, outcome domain, measurement, sector, language, publication type) |
+| `supplementary_data.xlsx` | Search strategy and strings, PRISMA counts, all screened records, full-text assessment, included and excluded studies, stratified, sensitivity, subgroup and meta-regression results, audit and corrections log, legend |
+| `analysis.R` | Reproduces stratified estimates, meta-regressions, subgroups, sensitivity analyses, small-study tests and the forest plot |
+| `Figure_1_PRISMA_flow.tif`, `Figure_2_Forest_by_coefficient_type.tif`, `Figure_3_Multilevel_framework.tif` | Figure 1 (PRISMA 2020 flow), Figure 2 (forest plot by coefficient type), Figure 3 (multilevel framework) |
 
 ## Coefficient types
 
@@ -29,7 +29,7 @@ Requirements: R >= 4.3 and the `metafor` package (>= 4.4).
 ```r
 install.packages("metafor")
 # from the repository root:
-source("code/analysis.R")
+source("analysis.R")
 ```
 
 Outputs are written to `output/` (created automatically): `results_main.csv`, `results_metareg.csv`,

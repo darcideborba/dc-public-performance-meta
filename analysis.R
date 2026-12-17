@@ -2,11 +2,11 @@
 # Meta-analytic dataset and replication code: dynamic capabilities and
 # organizational performance in public-sector studies
 # Reproduces Tables 3-4, subgroup estimates, sensitivity analyses and Figure 2.
-# Requires: R >= 4.3, metafor (>= 4.4). Input: data/effect_sizes_long.csv. Run from the repository root; outputs are written to output/
+# Requires: R >= 4.3, metafor (>= 4.4). Input: effect_sizes_long.csv (repository root). Run from the repository root; outputs are written to output/
 # =====================================================================
 suppressMessages(library(metafor))
 dir.create("output", showWarnings=FALSE)
-L <- read.csv(file.path("data","effect_sizes_long.csv"), stringsAsFactors=FALSE)
+L <- read.csv(if (file.exists(file.path("data","effect_sizes_long.csv"))) file.path("data","effect_sizes_long.csv") else "effect_sizes_long.csv", stringsAsFactors=FALSE)
 L$z <- atanh(L$value)
 agg <- aggregate(z ~ study+year+country+n+coef_type+dc_type+outcome_domain+outcome_measure+language, data=L, FUN=mean)
 agg$r <- tanh(agg$z)

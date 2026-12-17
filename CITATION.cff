@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+type: dataset
+title: "Meta-analytic dataset and replication code: dynamic capabilities and organizational performance in public-sector studies"
+abstract: "Dataset and R code supporting a systematic review and random-effects meta-analysis of quantitative studies on the association between dynamic capabilities and organizational performance in public-sector organizations (20 effect sizes, 14 studies), including search strategy, screening decisions, coding, audit log, analysis code and figures."
+authors:
+  - family-names: "Santos Júnior"
+    given-names: "Darci de Borba"
+    affiliation: "Instituto de Pesquisa Econômica Aplicada (Ipea)"
+    orcid: "https://orcid.org/0000-0001-9851-5034"
+version: "1.0.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/darcideborba/dc-public-performance-meta"
+license: CC-BY-4.0
+keywords:
+  - "dynamic capabilities"
+  - "public sector"
+  - "organizational performance"
+  - "meta-analysis"
+  - "systematic review"
+  - "public administration"

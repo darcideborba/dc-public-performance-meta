@@ -1,0 +1,26 @@
+{
+  "title": "Meta-analytic dataset and replication code: dynamic capabilities and organizational performance in public-sector studies",
+  "description": "<p>Dataset and R code supporting a systematic review and random-effects meta-analysis of quantitative studies on the association between dynamic capabilities and organizational performance in public-sector organizations.</p><p>The repository contains: (i) the effect-size dataset (20 effect sizes from 14 studies) with study, sample, construct, outcome and coefficient-type coding; (ii) supplementary workbook with search strategy and strings, PRISMA flow counts, screening and full-text assessment decisions, included and excluded studies, stratified, sensitivity, subgroup and meta-regression results, and the audit and corrections log; (iii) R code (metafor) that reproduces all stratified estimates, meta-regressions, sensitivity analyses, small-study tests and the forest plot; (iv) figures (PRISMA flow diagram, forest plot by coefficient type, multilevel framework).</p><p>Code is released under the MIT License; data, documentation and figures under CC BY 4.0. Bibliographic records list only metadata (authors, year, title, source, DOI) of published works.</p>",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Santos Júnior, Darci de Borba",
+      "affiliation": "Instituto de Pesquisa Econômica Aplicada (Ipea)",
+      "orcid": "0000-0001-9851-5034"
+    }
+  ],
+  "keywords": [
+    "dynamic capabilities",
+    "public sector",
+    "organizational performance",
+    "meta-analysis",
+    "systematic review",
+    "public administration",
+    "metafor",
+    "R"
+  ],
+  "license": "cc-by-4.0"
+}
